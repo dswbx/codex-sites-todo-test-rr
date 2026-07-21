@@ -1,0 +1,24 @@
+{
+	"$schema": "../node_modules/wrangler/config-schema.json",
+	"name": "done-shared-api",
+	"main": "src/index.js",
+	"account_id": "43a87e81fddee626a524103953ee7b99",
+	"compatibility_date": "2026-07-21",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"vars": {
+		"SITE_ORIGIN": "https://done-shared-todos.dswbx.chatgpt.site"
+	},
+	"observability": {
+		"enabled": true,
+		"head_sampling_rate": 1
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "done-shared-db",
+			"database_id": "a75d1447-4d93-4960-8702-de65be604536"
+		}
+	]
+}
